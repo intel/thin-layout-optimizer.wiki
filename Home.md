@@ -571,7 +571,7 @@ $> make install
 # Lower number means "closer". The exact value is not particularly meaningful.
 $> python3 ${DEMO_ROOT}/thin-layout-optimizer/scripts/compare-order-glb.py ${CUSTOM_LLVM_INSTALL}/bin/clang-18
 ...
-Distance: 265.48223611874994
+Distance: 125.38092655443599
 ...
 ```
 
