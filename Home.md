@@ -566,7 +566,7 @@ $> python3 ${DEMO_ROOT}/thin-layout-optimizer/scripts/compare-order-glb.py ${CUS
 ...
 Distance: 82950.86089733157
 ...
-$> ninja install
+$> make install
 # Re-compare distance after install (see that out linker script had an effect).
 # Lower number means "closer". The exact value is not particularly meaningful.
 $> python3 ${DEMO_ROOT}/thin-layout-optimizer/scripts/compare-order-glb.py ${CUSTOM_LLVM_INSTALL}/bin/clang-18
