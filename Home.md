@@ -573,7 +573,6 @@ $> python3 ${DEMO_ROOT}/thin-layout-optimizer/scripts/compare-order-glb.py ${CUS
 ...
 Distance: 265.48223611874994
 ...
-$> make install
 ```
 
 
